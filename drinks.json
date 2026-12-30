@@ -1,0 +1,535 @@
+[
+  {
+    "category": "coffee",
+    "name": "Caramel Cloud Coffee",
+    "desc": "Caramel • creamy • iced",
+    "ingredients": [
+      "2 espresso shots",
+      "20 ml caramel syrup",
+      "150 ml fresh milk",
+      "1 cup ice",
+      "Caramel drizzle"
+    ],
+    "emoji": "☕",
+    "theme": "caramel"
+  },
+  {
+    "category": "coffee",
+    "name": "Double Chocolate Mocha",
+    "desc": "Chocolate • rich • blended",
+    "ingredients": [
+      "2 espresso shots",
+      "20 ml chocolate sauce",
+      "150 ml milk",
+      "10 ml vanilla syrup",
+      "1 cup ice"
+    ],
+    "emoji": "🍫",
+    "theme": "mocha"
+  },
+  {
+    "category": "coffee",
+    "name": "Vanilla Velvet Latte",
+    "desc": "Vanilla • smooth • iced",
+    "ingredients": [
+      "2 espresso shots",
+      "15 ml vanilla syrup",
+      "180 ml milk",
+      "1 cup ice"
+    ],
+    "emoji": "🥛",
+    "theme": "vanilla"
+  },
+  {
+    "category": "coffee",
+    "name": "Hazelnut Dream",
+    "desc": "Nutty • aromatic • iced",
+    "ingredients": [
+      "2 espresso shots",
+      "20 ml hazelnut syrup",
+      "150 ml milk",
+      "1 cup ice"
+    ],
+    "emoji": "🌰",
+    "theme": "hazelnut"
+  },
+  {
+    "category": "coffee",
+    "name": "Matcha Espresso Fusion",
+    "desc": "Matcha • coffee • layered",
+    "ingredients": [
+      "1 espresso shot",
+      "2 g matcha",
+      "150 ml milk",
+      "10 ml vanilla syrup",
+      "1 cup ice"
+    ],
+    "emoji": "🍵",
+    "theme": "matcha"
+  },
+  {
+    "category": "coffee",
+    "name": "Coconut Coffee Bliss",
+    "desc": "Coconut • mellow • tropical",
+    "ingredients": [
+      "2 espresso shots",
+      "120 ml coconut milk",
+      "30 ml fresh milk",
+      "10 ml coconut syrup",
+      "1 cup ice"
+    ],
+    "emoji": "🥥",
+    "theme": "coconut"
+  },
+  {
+    "category": "coffee",
+    "name": "Brown Sugar Cinnamon",
+    "desc": "Warm spice • caramel notes",
+    "ingredients": [
+      "2 espresso shots",
+      "20 ml brown sugar syrup",
+      "150 ml milk",
+      "Pinch of cinnamon",
+      "1 cup ice"
+    ],
+    "emoji": "🤎",
+    "theme": "brown"
+  },
+  {
+    "category": "coffee",
+    "name": "White Chocolate Kiss",
+    "desc": "Sweet • silky • creamy",
+    "ingredients": [
+      "2 espresso shots",
+      "20 ml white chocolate sauce",
+      "150 ml milk",
+      "1 cup ice"
+    ],
+    "emoji": "🍮",
+    "theme": "white"
+  },
+  {
+    "category": "coffee",
+    "name": "Banana Coffee Shake",
+    "desc": "Banana • coffee • filling",
+    "ingredients": [
+      "2 espresso shots",
+      "½ ripe banana",
+      "150 ml milk",
+      "1 tsp honey",
+      "1 cup ice"
+    ],
+    "emoji": "🍌",
+    "theme": "banana"
+  },
+  {
+    "category": "coffee",
+    "name": "Cookies & Cream Frappe",
+    "desc": "Cookie • chocolate • blended",
+    "ingredients": [
+      "2 espresso shots",
+      "150 ml milk",
+      "2 chocolate sandwich biscuits",
+      "1 cup ice",
+      "Optional whipped cream"
+    ],
+    "emoji": "🍪",
+    "theme": "cookie"
+  },
+  {
+    "category": "mocktail",
+    "name": "Strawberry Mojito",
+    "desc": "Strawberry • mint • lime",
+    "ingredients": [
+      "5 strawberries",
+      "20 ml lime juice",
+      "15 ml sugar syrup",
+      "6 mint leaves",
+      "150 ml soda water"
+    ],
+    "emoji": "🍓",
+    "theme": "strawberry"
+  },
+  {
+    "category": "mocktail",
+    "name": "Blue Lagoon",
+    "desc": "Blue citrus • lemon • sparkling",
+    "ingredients": [
+      "20 ml blue citrus syrup",
+      "20 ml lemon juice",
+      "150 ml soda water",
+      "1 cup ice"
+    ],
+    "emoji": "🩵",
+    "theme": "blue"
+  },
+  {
+    "category": "mocktail",
+    "name": "Passion Paradise",
+    "desc": "Passion fruit • tangy • tropical",
+    "ingredients": [
+      "1 passion fruit",
+      "20 ml lime juice",
+      "15 ml honey",
+      "150 ml soda water"
+    ],
+    "emoji": "🟠",
+    "theme": "passion"
+  },
+  {
+    "category": "mocktail",
+    "name": "Watermelon Cooler",
+    "desc": "Watermelon • mint • refreshing",
+    "ingredients": [
+      "150 g watermelon",
+      "10 ml lime juice",
+      "6 mint leaves",
+      "50 ml soda water"
+    ],
+    "emoji": "🍉",
+    "theme": "watermelon"
+  },
+  {
+    "category": "mocktail",
+    "name": "Mango Sunrise",
+    "desc": "Mango • orange • tropical",
+    "ingredients": [
+      "100 g mango",
+      "80 ml orange juice",
+      "15 ml lemon juice",
+      "50 ml soda water"
+    ],
+    "emoji": "🥭",
+    "theme": "mango"
+  },
+  {
+    "category": "mocktail",
+    "name": "Lychee Rose",
+    "desc": "Lychee • floral • delicate",
+    "ingredients": [
+      "5 lychees",
+      "15 ml rose syrup",
+      "15 ml lime juice",
+      "150 ml soda water"
+    ],
+    "emoji": "🌹",
+    "theme": "rose"
+  },
+  {
+    "category": "mocktail",
+    "name": "Pineapple Ginger Zing",
+    "desc": "Pineapple • ginger • zesty",
+    "ingredients": [
+      "120 ml pineapple juice",
+      "10 ml ginger juice",
+      "15 ml lime juice",
+      "80 ml soda water"
+    ],
+    "emoji": "🍍",
+    "theme": "pineapple"
+  },
+  {
+    "category": "mocktail",
+    "name": "Green Apple Splash",
+    "desc": "Green apple • cucumber • lime",
+    "ingredients": [
+      "½ green apple",
+      "50 ml apple juice",
+      "30 g cucumber",
+      "15 ml lime juice",
+      "Soda water"
+    ],
+    "emoji": "🍏",
+    "theme": "apple"
+  },
+  {
+    "category": "mocktail",
+    "name": "Blueberry Lemon Fizz",
+    "desc": "Blueberry • lemon • sparkling",
+    "ingredients": [
+      "50 g blueberries",
+      "20 ml lemon juice",
+      "15 ml honey",
+      "150 ml soda water"
+    ],
+    "emoji": "🫐",
+    "theme": "blueberry"
+  },
+  {
+    "category": "mocktail",
+    "name": "Cranberry Sunset",
+    "desc": "Cranberry • orange • citrus",
+    "ingredients": [
+      "100 ml cranberry juice",
+      "80 ml orange juice",
+      "10 ml lime juice",
+      "Soda water"
+    ],
+    "emoji": "🍊",
+    "theme": "cranberry"
+  },
+  {
+    "category": "mocktail",
+    "name": "Kiwi Mint Crush",
+    "desc": "Kiwi • mint • lime",
+    "ingredients": [
+      "1 kiwi",
+      "6 mint leaves",
+      "20 ml lime juice",
+      "15 ml honey",
+      "Soda water"
+    ],
+    "emoji": "🥝",
+    "theme": "kiwi"
+  },
+  {
+    "category": "mocktail",
+    "name": "Pink Grapefruit Sparkle",
+    "desc": "Grapefruit • rosemary • bright",
+    "ingredients": [
+      "100 ml grapefruit juice",
+      "15 ml honey",
+      "10 ml lemon juice",
+      "Soda water",
+      "Rosemary garnish"
+    ],
+    "emoji": "🍹",
+    "theme": "grapefruit"
+  },
+  {
+    "category": "mocktail",
+    "name": "Tropical Coconut Twist",
+    "desc": "Mango • coconut • creamy",
+    "ingredients": [
+      "100 g mango",
+      "100 ml coconut water",
+      "40 ml coconut milk",
+      "10 ml lime juice"
+    ],
+    "emoji": "🥥",
+    "theme": "tropical"
+  },
+  {
+    "category": "mocktail",
+    "name": "Peach Tea Refresher",
+    "desc": "Peach • tea • mellow",
+    "ingredients": [
+      "100 ml chilled black tea",
+      "80 ml peach juice",
+      "10 ml lemon juice",
+      "10 ml honey",
+      "1 cup ice"
+    ],
+    "emoji": "🍑",
+    "theme": "peach"
+  },
+  {
+    "category": "mocktail",
+    "name": "Dragon Fruit Dream",
+    "desc": "Dragon fruit • lemonade • lime",
+    "ingredients": [
+      "100 g dragon fruit",
+      "100 ml lemonade",
+      "10 ml lime juice",
+      "1 cup ice"
+    ],
+    "emoji": "💗",
+    "theme": "dragon"
+  },
+  {
+    "category": "fruit",
+    "name": "Mango Banana Energy",
+    "desc": "Mango • banana • oat",
+    "ingredients": [
+      "100 g mango",
+      "½ banana",
+      "150 ml low-fat milk",
+      "1 tbsp oats"
+    ],
+    "emoji": "🥭",
+    "theme": "mango"
+  },
+  {
+    "category": "fruit",
+    "name": "Green Power Mix",
+    "desc": "Apple • cucumber • spinach",
+    "ingredients": [
+      "½ green apple",
+      "½ cucumber",
+      "1 handful spinach",
+      "150 ml coconut water",
+      "Lime juice"
+    ],
+    "emoji": "🥬",
+    "theme": "green"
+  },
+  {
+    "category": "fruit",
+    "name": "Strawberry Yogurt Blend",
+    "desc": "Strawberry • banana • yogurt",
+    "ingredients": [
+      "100 g strawberries",
+      "½ banana",
+      "100 g plain yogurt",
+      "80 ml water"
+    ],
+    "emoji": "🍓",
+    "theme": "berry"
+  },
+  {
+    "category": "fruit",
+    "name": "Pineapple Freshness",
+    "desc": "Pineapple • cucumber • mint",
+    "ingredients": [
+      "100 g pineapple",
+      "½ cucumber",
+      "6 mint leaves",
+      "150 ml coconut water"
+    ],
+    "emoji": "🍍",
+    "theme": "pineapple"
+  },
+  {
+    "category": "fruit",
+    "name": "Avocado Banana Cream",
+    "desc": "Avocado • banana • oats",
+    "ingredients": [
+      "¼ avocado",
+      "½ banana",
+      "150 ml milk",
+      "1 tbsp oats"
+    ],
+    "emoji": "🥑",
+    "theme": "avocado"
+  },
+  {
+    "category": "fruit",
+    "name": "Watermelon Berry Mix",
+    "desc": "Watermelon • strawberry • lime",
+    "ingredients": [
+      "150 g watermelon",
+      "50 g strawberries",
+      "10 ml lime juice",
+      "Ice"
+    ],
+    "emoji": "🍉",
+    "theme": "watermelon"
+  },
+  {
+    "category": "fruit",
+    "name": "Papaya Glow",
+    "desc": "Papaya • orange • carrot",
+    "ingredients": [
+      "100 g papaya",
+      "½ orange",
+      "½ carrot",
+      "100 ml water"
+    ],
+    "emoji": "🥕",
+    "theme": "papaya"
+  },
+  {
+    "category": "fruit",
+    "name": "Blueberry Brainy Blend",
+    "desc": "Blueberry • banana • oats",
+    "ingredients": [
+      "80 g blueberries",
+      "½ banana",
+      "1 tbsp oats",
+      "150 ml milk"
+    ],
+    "emoji": "🫐",
+    "theme": "blueberry"
+  },
+  {
+    "category": "fruit",
+    "name": "Kiwi Green Boost",
+    "desc": "Kiwi • apple • spinach",
+    "ingredients": [
+      "1 kiwi",
+      "½ green apple",
+      "1 handful spinach",
+      "150 ml water"
+    ],
+    "emoji": "🥝",
+    "theme": "kiwi"
+  },
+  {
+    "category": "fruit",
+    "name": "Dragon Fruit Vitality",
+    "desc": "Dragon fruit • banana • yogurt",
+    "ingredients": [
+      "100 g dragon fruit",
+      "½ banana",
+      "100 g plain yogurt",
+      "80 ml water"
+    ],
+    "emoji": "💗",
+    "theme": "dragon"
+  },
+  {
+    "category": "fruit",
+    "name": "Orange Carrot Sunrise",
+    "desc": "Orange • carrot • ginger",
+    "ingredients": [
+      "1 orange",
+      "½ carrot",
+      "Small piece ginger",
+      "100 ml water"
+    ],
+    "emoji": "🍊",
+    "theme": "orange"
+  },
+  {
+    "category": "fruit",
+    "name": "Tropical Vitamin Mix",
+    "desc": "Mango • passion fruit • banana",
+    "ingredients": [
+      "100 g mango",
+      "1 passion fruit",
+      "½ banana",
+      "120 ml coconut water"
+    ],
+    "emoji": "🌞",
+    "theme": "tropical"
+  },
+  {
+    "category": "fruit",
+    "name": "Guava Berry Boost",
+    "desc": "Guava • strawberry • yogurt",
+    "ingredients": [
+      "100 g guava",
+      "50 g strawberries",
+      "100 g plain yogurt",
+      "Water as needed"
+    ],
+    "emoji": "🍈",
+    "theme": "guava"
+  },
+  {
+    "category": "fruit",
+    "name": "Pear Hydration Mix",
+    "desc": "Pear • cucumber • celery",
+    "ingredients": [
+      "1 small pear",
+      "½ cucumber",
+      "1 celery stalk",
+      "150 ml water"
+    ],
+    "emoji": "🍐",
+    "theme": "pear"
+  },
+  {
+    "category": "fruit",
+    "name": "Fibre Tropical Blend",
+    "desc": "Pineapple • banana • chia",
+    "ingredients": [
+      "100 g pineapple",
+      "½ banana",
+      "1 tbsp chia seeds",
+      "150 ml milk or soy milk"
+    ],
+    "emoji": "🌴",
+    "theme": "fibre"
+  }
+]
