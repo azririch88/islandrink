@@ -1,4 +1,4 @@
-# Sip & Spin — Complete Cafe Cart Website
+# Island Drink — Complete Cafe Cart Website
 
 A responsive static website with 40 drink recipes:
 - 10 coffee blends
