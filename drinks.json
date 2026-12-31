@@ -3,6 +3,7 @@
     "category": "coffee",
     "name": "Caramel Cloud Coffee",
     "desc": "Caramel • creamy • iced",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "20 ml caramel syrup",
@@ -17,6 +18,7 @@
     "category": "coffee",
     "name": "Double Chocolate Mocha",
     "desc": "Chocolate • rich • blended",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "20 ml chocolate sauce",
