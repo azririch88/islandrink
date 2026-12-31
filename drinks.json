@@ -1,9 +1,9 @@
 [
   {
     "category": "coffee",
-    "name": "Caramel Cloud Coffee",
+    "name": "Caramel Macchiato",
     "desc": "Caramel • creamy • iced",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/caramelmacchiato.jpeg",
     "ingredients": [
       "2 espresso shots",
       "20 ml caramel syrup",
@@ -18,7 +18,7 @@
     "category": "coffee",
     "name": "Double Chocolate Mocha",
     "desc": "Chocolate • rich • blended",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/duplokokomatcha.jpeg",
     "ingredients": [
       "2 espresso shots",
       "20 ml chocolate sauce",
@@ -33,7 +33,7 @@
     "category": "coffee",
     "name": "Vanilla Velvet Latte",
     "desc": "Vanilla • smooth • iced",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/vanillavelvet.jpeg",
     "ingredients": [
       "2 espresso shots",
       "15 ml vanilla syrup",
@@ -47,7 +47,7 @@
     "category": "coffee",
     "name": "Hazelnut Dream",
     "desc": "Nutty • aromatic • iced",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/hazelnutcoffee.jpeg",
     "ingredients": [
       "2 espresso shots",
       "20 ml hazelnut syrup",
@@ -59,9 +59,9 @@
   },
   {
     "category": "coffee",
-    "name": "Matcha Espresso Fusion",
+    "name": "Matcha Espresso",
     "desc": "Matcha • coffee • layered",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/matchaespresso.jpeg",
     "ingredients": [
       "1 espresso shot",
       "2 g matcha",
@@ -74,9 +74,9 @@
   },
   {
     "category": "coffee",
-    "name": "Coconut Coffee Bliss",
+    "name": "Koka Coffee Bliss",
     "desc": "Coconut • mellow • tropical",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/kokacoffee.jpeg",
     "ingredients": [
       "2 espresso shots",
       "120 ml coconut milk",
@@ -89,9 +89,9 @@
   },
   {
     "category": "coffee",
-    "name": "Brown Sugar Cinnamon",
+    "name": "Cinnamon Coffee",
     "desc": "Warm spice • caramel notes",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/cinnamoncoffee.jpeg",
     "ingredients": [
       "2 espresso shots",
       "20 ml brown sugar syrup",
@@ -104,9 +104,9 @@
   },
   {
     "category": "coffee",
-    "name": "White Chocolate Kiss",
+    "name": "White Chocolate Coffee",
     "desc": "Sweet • silky • creamy",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/whitechocolatecoffee.jpeg",
     "ingredients": [
       "2 espresso shots",
       "20 ml white chocolate sauce",
@@ -118,9 +118,9 @@
   },
   {
     "category": "coffee",
-    "name": "Banana Coffee Shake",
+    "name": "Ventin Shake",
     "desc": "Banana • coffee • filling",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/ventincoffee.jpeg",
     "ingredients": [
       "2 espresso shots",
       "½ ripe banana",
@@ -135,7 +135,7 @@
     "category": "coffee",
     "name": "Cookies & Cream Frappe",
     "desc": "Cookie • chocolate • blended",
-    "image": "drinks/caramel-macchiato.jpg",
+    "image": "drinks/cookiesandcream.jpeg",
     "ingredients": [
       "2 espresso shots",
       "150 ml milk",
