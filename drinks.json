@@ -33,6 +33,7 @@
     "category": "coffee",
     "name": "Vanilla Velvet Latte",
     "desc": "Vanilla • smooth • iced",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "15 ml vanilla syrup",
@@ -46,6 +47,7 @@
     "category": "coffee",
     "name": "Hazelnut Dream",
     "desc": "Nutty • aromatic • iced",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "20 ml hazelnut syrup",
@@ -59,6 +61,7 @@
     "category": "coffee",
     "name": "Matcha Espresso Fusion",
     "desc": "Matcha • coffee • layered",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "1 espresso shot",
       "2 g matcha",
@@ -73,6 +76,7 @@
     "category": "coffee",
     "name": "Coconut Coffee Bliss",
     "desc": "Coconut • mellow • tropical",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "120 ml coconut milk",
@@ -87,6 +91,7 @@
     "category": "coffee",
     "name": "Brown Sugar Cinnamon",
     "desc": "Warm spice • caramel notes",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "20 ml brown sugar syrup",
@@ -101,6 +106,7 @@
     "category": "coffee",
     "name": "White Chocolate Kiss",
     "desc": "Sweet • silky • creamy",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "20 ml white chocolate sauce",
@@ -114,6 +120,7 @@
     "category": "coffee",
     "name": "Banana Coffee Shake",
     "desc": "Banana • coffee • filling",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "½ ripe banana",
@@ -128,6 +135,7 @@
     "category": "coffee",
     "name": "Cookies & Cream Frappe",
     "desc": "Cookie • chocolate • blended",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "2 espresso shots",
       "150 ml milk",
@@ -142,6 +150,7 @@
     "category": "mocktail",
     "name": "Strawberry Mojito",
     "desc": "Strawberry • mint • lime",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "5 strawberries",
       "20 ml lime juice",
@@ -156,6 +165,7 @@
     "category": "mocktail",
     "name": "Blue Lagoon",
     "desc": "Blue citrus • lemon • sparkling",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "20 ml blue citrus syrup",
       "20 ml lemon juice",
@@ -169,6 +179,7 @@
     "category": "mocktail",
     "name": "Passion Paradise",
     "desc": "Passion fruit • tangy • tropical",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "1 passion fruit",
       "20 ml lime juice",
@@ -182,6 +193,7 @@
     "category": "mocktail",
     "name": "Watermelon Cooler",
     "desc": "Watermelon • mint • refreshing",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "150 g watermelon",
       "10 ml lime juice",
@@ -195,6 +207,7 @@
     "category": "mocktail",
     "name": "Mango Sunrise",
     "desc": "Mango • orange • tropical",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g mango",
       "80 ml orange juice",
@@ -208,6 +221,7 @@
     "category": "mocktail",
     "name": "Lychee Rose",
     "desc": "Lychee • floral • delicate",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "5 lychees",
       "15 ml rose syrup",
@@ -221,6 +235,7 @@
     "category": "mocktail",
     "name": "Pineapple Ginger Zing",
     "desc": "Pineapple • ginger • zesty",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "120 ml pineapple juice",
       "10 ml ginger juice",
@@ -234,6 +249,7 @@
     "category": "mocktail",
     "name": "Green Apple Splash",
     "desc": "Green apple • cucumber • lime",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "½ green apple",
       "50 ml apple juice",
@@ -248,6 +264,7 @@
     "category": "mocktail",
     "name": "Blueberry Lemon Fizz",
     "desc": "Blueberry • lemon • sparkling",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "50 g blueberries",
       "20 ml lemon juice",
@@ -261,6 +278,7 @@
     "category": "mocktail",
     "name": "Cranberry Sunset",
     "desc": "Cranberry • orange • citrus",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 ml cranberry juice",
       "80 ml orange juice",
@@ -274,6 +292,7 @@
     "category": "mocktail",
     "name": "Kiwi Mint Crush",
     "desc": "Kiwi • mint • lime",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "1 kiwi",
       "6 mint leaves",
@@ -288,6 +307,7 @@
     "category": "mocktail",
     "name": "Pink Grapefruit Sparkle",
     "desc": "Grapefruit • rosemary • bright",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 ml grapefruit juice",
       "15 ml honey",
@@ -302,6 +322,7 @@
     "category": "mocktail",
     "name": "Tropical Coconut Twist",
     "desc": "Mango • coconut • creamy",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g mango",
       "100 ml coconut water",
@@ -315,6 +336,7 @@
     "category": "mocktail",
     "name": "Peach Tea Refresher",
     "desc": "Peach • tea • mellow",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 ml chilled black tea",
       "80 ml peach juice",
@@ -329,6 +351,7 @@
     "category": "mocktail",
     "name": "Dragon Fruit Dream",
     "desc": "Dragon fruit • lemonade • lime",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g dragon fruit",
       "100 ml lemonade",
@@ -342,6 +365,7 @@
     "category": "fruit",
     "name": "Mango Banana Energy",
     "desc": "Mango • banana • oat",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g mango",
       "½ banana",
@@ -355,6 +379,7 @@
     "category": "fruit",
     "name": "Green Power Mix",
     "desc": "Apple • cucumber • spinach",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "½ green apple",
       "½ cucumber",
@@ -369,6 +394,7 @@
     "category": "fruit",
     "name": "Strawberry Yogurt Blend",
     "desc": "Strawberry • banana • yogurt",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g strawberries",
       "½ banana",
@@ -382,6 +408,7 @@
     "category": "fruit",
     "name": "Pineapple Freshness",
     "desc": "Pineapple • cucumber • mint",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g pineapple",
       "½ cucumber",
@@ -395,6 +422,7 @@
     "category": "fruit",
     "name": "Avocado Banana Cream",
     "desc": "Avocado • banana • oats",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "¼ avocado",
       "½ banana",
@@ -408,6 +436,7 @@
     "category": "fruit",
     "name": "Watermelon Berry Mix",
     "desc": "Watermelon • strawberry • lime",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "150 g watermelon",
       "50 g strawberries",
@@ -421,6 +450,7 @@
     "category": "fruit",
     "name": "Papaya Glow",
     "desc": "Papaya • orange • carrot",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g papaya",
       "½ orange",
@@ -434,6 +464,7 @@
     "category": "fruit",
     "name": "Blueberry Brainy Blend",
     "desc": "Blueberry • banana • oats",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "80 g blueberries",
       "½ banana",
@@ -447,6 +478,7 @@
     "category": "fruit",
     "name": "Kiwi Green Boost",
     "desc": "Kiwi • apple • spinach",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "1 kiwi",
       "½ green apple",
@@ -460,6 +492,7 @@
     "category": "fruit",
     "name": "Dragon Fruit Vitality",
     "desc": "Dragon fruit • banana • yogurt",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g dragon fruit",
       "½ banana",
@@ -473,6 +506,7 @@
     "category": "fruit",
     "name": "Orange Carrot Sunrise",
     "desc": "Orange • carrot • ginger",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "1 orange",
       "½ carrot",
@@ -486,6 +520,7 @@
     "category": "fruit",
     "name": "Tropical Vitamin Mix",
     "desc": "Mango • passion fruit • banana",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g mango",
       "1 passion fruit",
@@ -499,6 +534,7 @@
     "category": "fruit",
     "name": "Guava Berry Boost",
     "desc": "Guava • strawberry • yogurt",
+    "image": "drinks/caramel-macchiato.jpg",
     "ingredients": [
       "100 g guava",
       "50 g strawberries",
